@@ -1,0 +1,6 @@
+{
+  "provider": "google-test",
+  "publisherId": "",
+  "fallback": "mock",
+  "videos": []
+}
