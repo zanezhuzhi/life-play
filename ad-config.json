@@ -1,6 +1,6 @@
 {
   "provider": "google-test",
-  "publisherId": "",
+  "publisherId": "ca-pub-9520241312447989",
   "fallback": "mock",
   "videos": []
 }
